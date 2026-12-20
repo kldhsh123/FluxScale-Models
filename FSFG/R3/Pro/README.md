@@ -1,5 +1,9 @@
 # FluxScale Pro R3
 
-Training is in progress. No Pro R3 weights have been released here yet.
+Quality-oriented FSFG model from the best EMA checkpoint at step 45,000 (epoch 36).
 
-[Available R3 models](../../../README.md)
+- [Full ONNX](ONNX/fsfg_pro.onnx) generates an interpolated RGB frame.
+- [Motion-only ONNX](ONNX/fsfg_pro_motion.onnx) predicts flow and mask logits.
+- [FluxScale bundle](FluxScale/fsfg-pro/) requires engine support for `fsfg-pro`.
+
+[Usage and validation](../../../README.md) · [CC BY-NC 4.0](../../../LICENSE)

@@ -16,12 +16,13 @@ Watch the train windows as they pass the trees. Both panels use the same origina
 | --- | --- | --- | --- | --- |
 | **FluxScale Lite R3** | Lightweight game frame generation | [Lite](FSFG/R3/Lite/ONNX/fsfg_lite.onnx) | [Lite motion](FSFG/R3/Lite/ONNX/fsfg_lite_motion.onnx) | [fsfg-lite](FSFG/R3/Lite/FluxScale/fsfg-lite/) |
 | **FluxScale Base R3** | General-purpose frame interpolation | [Base](FSFG/R3/Base/ONNX/fsfg_base.onnx) | [Base motion](FSFG/R3/Base/ONNX/fsfg_base_motion.onnx) | [fsfg-base](FSFG/R3/Base/FluxScale/fsfg-base/) |
+| **FluxScale Pro R3** | Quality-oriented frame interpolation | [Pro](FSFG/R3/Pro/ONNX/fsfg_pro.onnx) | [Pro motion](FSFG/R3/Pro/ONNX/fsfg_pro_motion.onnx) | [fsfg-pro](FSFG/R3/Pro/FluxScale/fsfg-pro/) |
 
-[Pro R3](FSFG/R3/Pro/) is still in training. This repository contains inference files only.
+This repository contains inference files only.
 
 ### FluxScale app
 
-In a compatible [FluxScale](https://github.com/kldhsh123/FluxScale) build, select the FluxScale engine and choose a bundled model. For manual deployment, keep all three files together under `models/fsfg-lite/` or `models/fsfg-base/`. Use the graph, manifest and binary from the same release.
+In a compatible [FluxScale](https://github.com/kldhsh123/FluxScale) build, select the FluxScale engine and choose a bundled model. For manual deployment, keep all three files together under `models/fsfg-lite/`, `models/fsfg-base/` or `models/fsfg-pro/`. Pro requires a build that supports the Pro model ID. Use the graph, manifest and binary from the same release.
 
 ### ONNX
 
@@ -60,6 +61,7 @@ PSNR in dB from the best EMA checkpoints with 360p motion estimation and full-re
 | --- | ---: | ---: | ---: |
 | Lite R3 | 20,000 | 24.7784 | 27.0759 |
 | Base R3 | 29,988 | 25.0102 | 28.1442 |
+| Pro R3 | 45,000 | 25.1347 | 28.4255 |
 
 ## Integrity and releases
 
