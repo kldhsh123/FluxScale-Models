@@ -1,0 +1,10 @@
+af88832fba64386492a8559fc6b6d4d5486677d958deb87a4f4b7ff8d8fd9835  FSFG/R3/Base/FluxScale/fsfg-base/graph.json
+9d20259b14c328fc857668dd207c536b6bb74bf6c091e45583019a437ae4533e  FSFG/R3/Base/FluxScale/fsfg-base/manifest.json
+8e31a2b9b16c6c2a0dc1a5c78bd37abe0f18e4529288dbc4fcf214e27c5ea78c  FSFG/R3/Base/FluxScale/fsfg-base/motion.bin
+2e63fa5857aa00bbddb4f91501f9bdb3e16d0ae37fb9e91e5b4fe3769dcfd16e  FSFG/R3/Base/ONNX/fsfg_base.onnx
+cb6a90372be1aa44dd2a65898156956bb3b92de465fa34806d85f8c478f00397  FSFG/R3/Base/ONNX/fsfg_base_motion.onnx
+db52a0bc7efd62fb97735815dd8d0e8609c81ee342a9bf2583fc1c07738f8e5f  FSFG/R3/Lite/FluxScale/fsfg-lite/graph.json
+d2b113f20f54d0b96834737f0b2ab612aabba320bdd14cc2aaefa5ea70467161  FSFG/R3/Lite/FluxScale/fsfg-lite/manifest.json
+50b8f939136218649d5fd876fbb2d656529aadc1aea6a6eb31dd86a35cdaa488  FSFG/R3/Lite/FluxScale/fsfg-lite/motion.bin
+92f80efdefa04cc86028d76db7cd3048d3420891cf6b0fbac981fbcedb3280ad  FSFG/R3/Lite/ONNX/fsfg_lite.onnx
+820278e2e70ed2ed21a9ca1b71922033934c22b6b386c39363e944a7ebb390d2  FSFG/R3/Lite/ONNX/fsfg_lite_motion.onnx
