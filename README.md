@@ -2,13 +2,11 @@
 
 Official inference weights for FluxScale Frame Generation (FSFG). The models estimate motion between two frames to generate intermediate frames.
 
-## 12 FPS → 48 FPS · FluxScale Base R3
+## 12 FPS → 48 FPS · FluxScale R3
 
-![A train crossing a bridge at 12 FPS on the left and 48 FPS with FluxScale Base R3 on the right](assets/base-r3-12-to-48.gif)
+![2x2 comparison of the 12 FPS input with 48 FPS interpolation from FluxScale Lite R3, Base R3 and Pro R3](assets/r3-12-to-48.gif)
 
-Watch the train windows as they pass the trees. Both panels use the same original 12 FPS animation. The right panel adds three frames per interval using the full Base R3 ONNX model at t = 0.25, 0.50 and 0.75. The GIF averages 48 FPS over a one-second loop. This offline demo illustrates interpolation quality, not real-time throughput.
-
-[View the same scene with FluxScale Lite R3](assets/lite-r3-12-to-48.gif)
+Watch the train windows behind the trees, the spinning wind turbines, the flying birds and the sailboats passing behind the bridge piers. All four panels use the same 12 FPS animation. The Lite R3, Base R3 and Pro R3 panels add three frames per interval using each full ONNX model at t = 0.25, 0.50 and 0.75. The GIF averages 48 FPS over a 1.5-second loop. This offline demo illustrates interpolation quality, not real-time throughput.
 
 ## Choose a model
 
@@ -22,7 +20,7 @@ This repository contains inference files only.
 
 ### FluxScale app
 
-In a compatible [FluxScale](https://github.com/kldhsh123/FluxScale) build, select the FluxScale engine and choose a bundled model. For manual deployment, keep all three files together under `models/fsfg-lite/`, `models/fsfg-base/` or `models/fsfg-pro/`. Pro requires a build that supports the Pro model ID. Use the graph, manifest and binary from the same release.
+In [FluxScale](https://github.com/kldhsh123/FluxScale), select the FluxScale engine and choose Lite, Base or Pro from the bundled models.
 
 ### ONNX
 
